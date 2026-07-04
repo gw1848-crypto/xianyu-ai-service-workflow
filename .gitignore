@@ -1,0 +1,19 @@
+# Authentication and local state
+*.cookie
+*.cookies
+*.token
+*.log
+*.sqlite
+*.db
+.env
+.env.*
+auth/
+sessions/
+qr-*.png
+
+# Local output
+dist/
+tmp/
+__pycache__/
+.DS_Store
+Thumbs.db
